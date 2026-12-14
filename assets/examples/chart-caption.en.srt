@@ -1,0 +1,7 @@
+1
+00:00:02,000 --> 00:00:05,200
+Start with the chart's date range.
+
+2
+00:00:05,200 --> 00:00:08,400
+This chart covers January to March.

@@ -65,19 +65,19 @@ assert.ok(
   "Open Graph title should be present",
 );
 assert.ok(
-  /property="og:url"\s+content="https:\/\/makesynt\.github\.io\/seqvio-landing\/"/.test(
+  /property="og:url"\s+content="https:\/\/seqvio\.com\/"/.test(
     html,
   ),
   "Open Graph URL should use the deployed GitHub Pages URL",
 );
 assert.ok(
   html.includes(
-    'rel="canonical" href="https://makesynt.github.io/seqvio-landing/"',
+    'rel="canonical" href="https://seqvio.com/"',
   ),
   "Canonical URL should use the deployed GitHub Pages URL",
 );
 assert.ok(
-  /content="https:\/\/makesynt\.github\.io\/seqvio-landing\/assets\/images\/hero-poster\.jpg"/.test(
+  /content="https:\/\/seqvio\.com\/assets\/images\/hero-poster\.jpg"/.test(
     html,
   ),
   "Open Graph image should use the current absolute hero poster URL",
